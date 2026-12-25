@@ -1,0 +1,55 @@
+[build]
+  publish = "."
+
+# Clean URLs for every category page (no .html extension)
+[[redirects]]
+  from = "/"
+  to = "/rooms"
+  status = 301
+
+[[redirects]]
+  from = "/rooms"
+  to = "/rooms/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/standard"
+  to = "/standard/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/premium"
+  to = "/premium/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/deluxe"
+  to = "/deluxe/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/family"
+  to = "/family/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/property"
+  to = "/property/index.html"
+  status = 200
+
+# Cache images cleanly while keeping HTML fresh
+[[headers]]
+  for = "/photos/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

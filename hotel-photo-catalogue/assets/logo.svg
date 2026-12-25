@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Hotel Hill Top Forest Palace Emblem">
+  <rect x="6" y="6" width="52" height="52" rx="26" stroke="#8C7762" stroke-width="1.4"/>
+  <path d="M18 46V31C18 23.268 24.268 17 32 17C39.732 17 46 23.268 46 31V46" stroke="#8C7762" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M25 46V32C25 28.134 28.134 25 32 25C35.866 25 39 28.134 39 32V46" stroke="#B69F86" stroke-width="1.15" stroke-linecap="round"/>
+  <line x1="14" y1="46" x2="50" y2="46" stroke="#8C7762" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="32" cy="12" r="1.5" fill="#8C7762"/>
+</svg>
